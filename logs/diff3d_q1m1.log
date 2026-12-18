@@ -1,0 +1,20 @@
+Q1 mu=1 N=8 unknowns=343 hmin=2.5e-01 factors(957 nodes) 2s
+  s=0.25 K=336 its=6 solve=0s energy=3.9590449458982
+  s=0.5 K=214 its=6 solve=0s energy=2.2890587014622
+  s=0.75 K=192 its=6 solve=0s energy=1.2407026923339
+  total 2s
+Q1 mu=1 N=16 unknowns=3375 hmin=1.2e-01 factors(963 nodes) 4s
+  s=0.25 K=339 its=7 solve=0s energy=4.3694032926769 d_prod=6.4059218445e-01 d_ref=6.4059218443e-01 d_wide=6.4059218443e-01 d_energy=6.4059218445e-01
+  s=0.5 K=217 its=8 solve=0s energy=2.4690298656805 d_prod=4.2423008406e-01 d_ref=4.2423008405e-01 d_wide=4.2423008405e-01 d_energy=4.2423008406e-01
+  s=0.75 K=194 its=7 solve=0s energy=1.3028901916544 d_prod=2.4937421543e-01 d_ref=2.4937421543e-01 d_wide=2.4937421543e-01 d_energy=2.4937421543e-01
+  total 5s
+Q1 mu=1 N=32 unknowns=29791 hmin=6.2e-02 factors(968 nodes) 10s
+  s=0.25 K=342 its=8 solve=1s energy=4.5781125752522 d_prod=4.5684711072e-01 d_ref=4.5684711072e-01 d_wide=4.5684711072e-01 d_energy=4.5684711072e-01 rate=0.488
+  s=0.5 K=220 its=8 solve=1s energy=2.5534327485996 d_prod=2.9052174259e-01 d_ref=2.9052174259e-01 d_wide=2.9052174259e-01 d_energy=2.9052174259e-01 rate=0.546
+  s=0.75 K=197 its=8 solve=0s energy=1.3271080887509 d_prod=1.5562100468e-01 d_ref=1.5562100468e-01 d_wide=1.5562100468e-01 d_energy=1.5562100468e-01 rate=0.680
+  total 14s
+Q1 mu=1 N=64 unknowns=250047 hmin=3.1e-02 factors(974 nodes) 25s
+  s=0.25 K=345 its=8 solve=15s energy=4.6829038150305 d_prod=3.2371475063e-01 d_ref=3.2371475063e-01 d_wide=3.2371475063e-01 d_energy=3.2371475063e-01 rate=0.497
+  s=0.5 K=222 its=9 solve=11s energy=2.5937313990988 d_prod=2.0074523780e-01 d_ref=2.0074523780e-01 d_wide=2.0074523780e-01 d_energy=2.0074523780e-01 rate=0.533
+  s=0.75 K=200 its=8 solve=9s energy=1.3371700859619 d_prod=1.0030950708e-01 d_ref=1.0030950708e-01 d_wide=1.0030950708e-01 d_energy=1.0030950708e-01 rate=0.634
+  total 91s

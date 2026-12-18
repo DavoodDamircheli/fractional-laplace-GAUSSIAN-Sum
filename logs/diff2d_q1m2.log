@@ -1,0 +1,26 @@
+Q1 mu=2 N=8 unknowns=49 hmin=6.2e-02 factors(968 nodes) 3s
+  s=0.25 K=342 its=8 solve=0s energy=2.769158559506175
+  s=0.5 K=220 its=8 solve=0s energy=1.775576103268753
+  s=0.75 K=197 its=8 solve=0s energy=1.032380966205973
+  total 3s
+Q1 mu=2 N=16 unknowns=225 hmin=1.6e-02 factors(979 nodes) 5s
+  s=0.25 K=348 its=9 solve=0s energy=2.837237982082940 d_prod=2.6092033761e-01 d_ref=2.6092033761e-01 d_wide=2.6092033761e-01 d_energy=2.6092033761e-01
+  s=0.5 K=225 its=10 solve=0s energy=1.808330837019213 d_prod=1.8098268909e-01 d_ref=1.8098268909e-01 d_wide=1.8098268909e-01 d_energy=1.8098268909e-01
+  s=0.75 K=203 its=9 solve=0s energy=1.047759080596942 d_prod=1.2400852548e-01 d_ref=1.2400852548e-01 d_wide=1.2400852548e-01 d_energy=1.2400852548e-01
+  total 5s
+Q1 mu=2 N=32 unknowns=961 hmin=3.9e-03 factors(991 nodes) 12s
+  s=0.25 K=353 its=10 solve=0s energy=2.854256177385862 d_prod=1.3045380525e-01 d_ref=1.3045380524e-01 d_wide=1.3045380524e-01 d_energy=1.3045380525e-01 rate=1.000
+  s=0.5 K=231 its=11 solve=0s energy=1.816364783522171 d_prod=8.9632284936e-02 d_ref=8.9632284936e-02 d_wide=8.9632284936e-02 d_energy=8.9632284937e-02 rate=1.014
+  s=0.75 K=208 its=10 solve=0s energy=1.051304297110655 d_prod=5.9541720782e-02 d_ref=5.9541720782e-02 d_wide=5.9541720782e-02 d_energy=5.9541720782e-02 rate=1.058
+  total 12s
+Q1 mu=2 N=64 unknowns=3969 hmin=9.8e-04 factors(1002 nodes) 32s
+  s=0.25 K=359 its=11 solve=0s energy=2.858509602064506 d_prod=6.5218284849e-02 d_ref=6.5218284849e-02 d_wide=6.5218284849e-02 d_energy=6.5218284849e-02 rate=1.000
+  s=0.5 K=236 its=12 solve=0s energy=1.818355208489560 d_prod=4.4614178995e-02 d_ref=4.4614178995e-02 d_wide=4.4614178995e-02 d_energy=4.4614178995e-02 rate=1.007
+  s=0.75 K=214 its=11 solve=0s energy=1.052134261647483 d_prod=2.8809105102e-02 d_ref=2.8809105102e-02 d_wide=2.8809105102e-02 d_energy=2.8809105103e-02 rate=1.047
+  total 33s
+Q1 mu=2 N=128 unknowns=16129 hmin=2.4e-04 factors(1013 nodes) 115s
+  s=0.25 K=364 its=11 solve=2s energy=2.859572824330978 d_prod=3.2607089206e-02 d_ref=3.2607089206e-02 d_wide=3.2607089206e-02 d_energy=3.2607089206e-02 rate=1.000
+  s=0.5 K=242 its=12 solve=2s energy=1.818850606506219 d_prod=2.2257538423e-02 d_ref=2.2257538423e-02 d_wide=2.2257538423e-02 d_energy=2.2257538423e-02 rate=1.003
+  s=0.75 K=219 its=11 solve=1s energy=1.052331534521421 d_prod=1.4045386215e-02 d_ref=1.4045386215e-02 d_wide=1.4045386215e-02 d_energy=1.4045386215e-02 rate=1.036
+  total 121s
+Killed

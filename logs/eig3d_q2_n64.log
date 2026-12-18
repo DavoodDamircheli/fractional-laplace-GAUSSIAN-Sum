@@ -1,0 +1,6 @@
+d=3 Q2 mu=6 N=16 unknowns=29791 s=0.25 K=381 (lobpcg its=14 matvecs=16 residual/initial 2.3e-09, 2s): 1.4728962324522
+d=3 Q2 mu=6 N=16 unknowns=29791 s=0.5 K=258 (lobpcg its=12 matvecs=14 residual/initial 5.3e-09, 1s): 2.3491727699355
+d=3 Q2 mu=6 N=16 unknowns=29791 s=0.75 K=236 (lobpcg its=11 matvecs=13 residual/initial 9.9e-09, 1s): 4.0322829304470
+d=3 Q2 mu=6 N=64 unknowns=2048383 s=0.25 K=414 (lobpcg its=15 matvecs=17 residual/initial 2.4e-09, 679s): 1.4728899222225   lam1 change 6.31e-06
+d=3 Q2 mu=6 N=64 unknowns=2048383 s=0.5 K=292 (lobpcg its=13 matvecs=15 residual/initial 2.0e-09, 438s): 2.3491219094118   lam1 change 5.09e-05
+d=3 Q2 mu=6 N=64 unknowns=2048383 s=0.75 K=269 (lobpcg its=13 matvecs=15 residual/initial 1.8e-09, 306s): 4.0321049687013   lam1 change 1.78e-04

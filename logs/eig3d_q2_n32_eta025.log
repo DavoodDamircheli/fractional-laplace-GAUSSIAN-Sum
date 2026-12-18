@@ -1,0 +1,3 @@
+d=3 Q2 mu=6 N=32 unknowns=250047 s=0.25 K=793 (lobpcg its=17 matvecs=20 residual/initial 5.9e-11 res=[1.1e-10] resP=[7.9e-12], 84s): 1.4728901346806
+d=3 Q2 mu=6 N=32 unknowns=250047 s=0.5 K=549 (lobpcg its=15 matvecs=18 residual/initial 6.8e-11 res=[4.8e-09] resP=[5.0e-12], 54s): 2.3491240485900
+d=3 Q2 mu=6 N=32 unknowns=250047 s=0.75 K=503 (lobpcg its=15 matvecs=18 residual/initial 1.0e-11 res=[2.5e-09] resP=[5.9e-14], 49s): 4.0321135553573
